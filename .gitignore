@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+test-results/
+playwright-report/
+report.html
+allure-results/
